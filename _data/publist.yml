@@ -1,5 +1,3 @@
-#2026
-
 ## Template
 # - title:
 #   authors:
@@ -10,6 +8,15 @@
 #       display: PDF
 #     - url:
 #       display: Code
+
+#2027
+
+- title: "Retrieval for Reasoning OR Reasoning for Retrieval: A Legal Case!"
+  authors: Parisa Kordjamshidi, Madhavan Seshadri, Leslie Barrett, Rishikanth Chandrasekaran, Enrico Santus
+  venue: The 20th Conference of the European Chapter of the Association for Computational Linguistics (EACL 2027 Main Conference)
+  year: 2027
+
+#2026
 
 - title: "Modeling the Developmental Shift in Telicity Acquisition"
   authors: Ellie Xia, Parisa Kordjamshidi, Alan Hezao Ke

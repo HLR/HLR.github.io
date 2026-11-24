@@ -5,6 +5,10 @@
 #   headline: "[Announcement Verb] that [Name/Team]'s paper, '[Full Paper Title]', has been accepted for [Conference Name]! Many congratulations to [Name]!"
 #   top: 1
 
+- date: <i>November 12, 2026</i>
+  headline: "We are pleased to announce that Dr. Parisa Kordjamshidi's paper, 'Retrieval for Reasoning OR Reasoning for Retrieval: A Legal Case!', has been accepted for the EACL 2027 Main Conference. Congratulations to Dr. Kordjamshidi and her coauthors."
+  top: 1
+
 - date: <i>October 8th 2026</i>
   headline: "Congratulations to our great member Dr. Darius Nafar on successfully defending his PhD dissertation! We all wish him the best for the next phase of his life!"
   top: 1
