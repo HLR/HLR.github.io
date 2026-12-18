@@ -5,6 +5,14 @@
 #   headline: "[Announcement Verb] that [Name/Team]'s paper, '[Full Paper Title]', has been accepted for [Conference Name]! Many congratulations to [Name]!"
 #   top: 1
 
+- date: <i>December 17, 2026</i>
+  headline: "Congratulations to Danial Kamali on the acceptance of his paper, 'What English-Only, Non-Frontier Evaluation Misses About Consistency-Based Confidence Estimation', at ICLR 2027! Danial took the time to address each reviewer's concerns during the rebuttal, and his careful revisions made the paper stronger."
+  top: 1
+
+- date: <i>December 17, 2026</i>
+  headline: "Two more acceptances to round out the year! Danial Kamali will lead the SPAVLE workshop at ICLR 2027, and Tanawan Premsri will lead a tutorial on spatial language at NAACL 2027. Congratulations to Danial and Tanawan!"
+  top: 1
+
 - date: <i>November 12, 2026</i>
   headline: "We are pleased to announce that Dr. Parisa Kordjamshidi's paper, 'Retrieval for Reasoning OR Reasoning for Retrieval: A Legal Case!', has been accepted for the EACL 2027 Main Conference. Congratulations to Dr. Kordjamshidi and her coauthors."
   top: 1
